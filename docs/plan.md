@@ -721,6 +721,18 @@ in the style picked from four tried in the studio (the sheen).
   llms.txt). The README was rewritten for a public library (what it is, quick start for agents and
   by hand, what is in the box, theming, the five rules, FAQ, develop) in English, Chinese and
   Japanese; the site itself stays English and Chinese.
+- **The lattice, a prototype** (2026-11-10): the author wants zzzUI to go past a tribute, with
+  motion that surprises, and asked whether shader cards were the way in. Decided against a set of
+  unrelated shader cards (every effects library has them, they do not belong to the slab system,
+  and WebGL costs a dependency and a context each). Instead one engine in zzzUI's own grammar: a
+  grid of cells sheared by `--zero-slant`, each cell a small slab, lit by a field that depends only
+  on time (so it pauses, stands still for reduced motion and scrubs), Canvas 2D, one loop for the
+  page, nothing glowing. It takes the text colour like an icon. Tried in `/studio/lattice` as ten
+  motions, loaders, a backdrop that follows the pointer and card surfaces in rarity colours. The
+  technique (a fixed grid, a shape that slides under it) comes from three private lookbook
+  sections that replicate other people's work; none of their designs is used. Next, if the feel
+  is right: move it to `lib/zero` and `components/zero`, a registry item, docs, the home page's
+  first screen, and one timeline-driven block.
 
 ## The look is ours
 
