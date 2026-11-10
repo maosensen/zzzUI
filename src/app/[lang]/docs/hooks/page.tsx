@@ -31,8 +31,8 @@ import { duration, ease, transition } from "@/lib/zero/motion";
 const accentCode = `import { useAccent, accentContrast, MIN_CONTRAST } from "@/components/zero/accent-switch";
 
 const [accent, choose] = useAccent({ storageKey: "zero-accent" });
-choose("cyan"); // writes data-zero-accent on <html> and remembers it
-accentContrast("#2ee6d6") >= MIN_CONTRAST; // ink reads on it`;
+choose("amber"); // writes data-zero-accent on <html> and remembers it
+accentContrast("#ffbf3c") >= MIN_CONTRAST; // ink reads on it`;
 
 const scriptCode = `<html lang="en" suppressHydrationWarning>
   <head>

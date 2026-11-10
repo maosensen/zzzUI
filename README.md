@@ -143,7 +143,7 @@ level rewards and daily schedule.
 **Charts**: 59 Recharts charts in zzzUI's look, in seven kinds (area, bar, line, pie, radar,
 radial, and tooltips), each its own registry item.
 
-**Foundation**: the tokens, the motion timings, 30 icons drawn for zzzUI, twelve accent presets,
+**Foundation**: the tokens, the motion timings, 30 icons drawn for zzzUI, four accent presets,
 five rarity tiers, corner presets, right-to-left support and the hooks the components share.
 
 **Guides**: a game settings menu, a health bar with a damage trail, theming, accessibility, motion,
@@ -162,8 +162,8 @@ follows:
 
 ```tsx
 // corners: none (cut on the slant, the default), sm, md, lg or full
-// accents: twelve presets, or "custom" with your own colour
-<html lang="en" data-zero-radius="md" data-zero-accent="cyan">
+// accents: lime, amber, mono or yellow, or "custom" with your own colour
+<html lang="en" data-zero-radius="md" data-zero-accent="amber">
 ```
 
 See [Theming](https://zzzui.catforest.dev/docs/guides/theme-tokens),

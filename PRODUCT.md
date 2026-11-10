@@ -42,7 +42,7 @@ commands. Works in Next, Vite, TanStack Start, React Router and Astro.
 - Colours, sizes, outlines, the slant and motion come from the token and motion modules.
 - Rotate only short display lettering whose length is known; content headings stay level.
 - Everything on the showcase is invented for it; demos are real working components.
-- Twelve accents the visitor can switch (accent picker), corner presets (`data-zero-radius`).
+- Four accents the visitor can switch (accent picker), corner presets (`data-zero-radius`).
 - Reduced motion is honoured throughout.
 
 ## Brand Commitments
@@ -55,7 +55,7 @@ commands. Works in Next, Vite, TanStack Start, React Router and Astro.
 
 ## Evidence on Hand
 
-Real: about 85 components, 12 blocks, 12 accents, solid icon set drawn in code, MIT licence, the
+Real: about 85 components, 12 blocks, four accents, solid icon set drawn in code, MIT licence, the
 GitHub repository, versioned changelog. No users, testimonials, download counts or adopters exist;
 none may be invented.
 

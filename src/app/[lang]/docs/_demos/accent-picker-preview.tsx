@@ -20,7 +20,7 @@ export default function AccentPickerPreview() {
           aria-label="Accent of the preview"
         />
         <span className="font-zero-text text-zero-sm text-zero-text-2">
-          Twelve presets, or a colour of your own
+          Four presets, or a colour of your own
         </span>
       </div>
       <div

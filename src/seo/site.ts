@@ -1603,13 +1603,13 @@ export const PAGES = [
     path: "/docs/accent-switch",
     title: "Accent switch",
     description:
-      "Switch a React UI's accent colour at runtime with zzzUI: twelve presets set by a data attribute, chosen with swatches, remembered across visits.",
+      "Switch a React UI's accent colour at runtime with zzzUI: four presets set by a data attribute, chosen with swatches, remembered across visits.",
     crumb: "Accent switch",
     group: "foundation",
     zh: {
       title: "Accent switch",
       description:
-        "用 zzzUI 在运行时切换 React 界面的强调色：12 种预设通过 data 属性设置，以色块选取，再次访问时保留所选。",
+        "用 zzzUI 在运行时切换 React 界面的强调色：四种预设通过 data 属性设置，以色块选取，再次访问时保留所选。",
       crumb: "Accent switch",
     },
   },
@@ -1617,13 +1617,13 @@ export const PAGES = [
     path: "/docs/accent-picker",
     title: "Accent picker",
     description:
-      "A theme colour picker for React with zzzUI: twelve accent presets in a popover, or a colour of your own kept legible, remembered across visits.",
+      "A theme colour picker for React with zzzUI: four accent presets in a popover, or a colour of your own kept legible, remembered across visits.",
     crumb: "Accent picker",
     group: "foundation",
     zh: {
       title: "Accent picker",
       description:
-        "基于 zzzUI 的 React 主题色选择器：弹出层中提供 12 种强调色预设，也可自定义颜色，文字始终可读，所选颜色在再次访问时保留。",
+        "基于 zzzUI 的 React 主题色选择器：弹出层中提供四种强调色预设，也可自定义颜色，文字始终可读，所选颜色在再次访问时保留。",
       crumb: "Accent picker",
     },
   },
@@ -1898,13 +1898,13 @@ export const PAGES = [
     path: "/docs/colors",
     title: "Colours",
     description:
-      "zzzUI's colour tokens: the charcoal grounds and surfaces, three text greys with their contrast, the accent and its twelve presets, focus, danger and the five rarity tiers.",
+      "zzzUI's colour tokens: the charcoal grounds and surfaces, three text greys with their contrast, the accent and its four presets, focus, danger and the five rarity tiers.",
     crumb: "Colours",
     group: "foundation",
     zh: {
       title: "颜色",
       description:
-        "zzzUI 的颜色设计 token：炭灰底色与面板色、三档文字灰及其对比度、强调色与十二个预设、焦点色、危险色和五档稀有度。",
+        "zzzUI 的颜色设计 token：炭灰底色与面板色、三档文字灰及其对比度、强调色与四个预设、焦点色、危险色和五档稀有度。",
       crumb: "颜色",
     },
   },

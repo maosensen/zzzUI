@@ -221,20 +221,12 @@ const rarities: Swatch[] = [
   },
 ];
 
-/** The twelve presets with their raw values, as tokens.css declares them. */
+/** The four presets with their raw values, as tokens.css declares them. */
 const presets = [
   { name: "lime", hex: "#cde31c", nearTier: false },
-  { name: "cyan", hex: "#2ee6d6", nearTier: false },
-  { name: "magenta", hex: "#ff5daf", nearTier: false },
   { name: "amber", hex: "#ffbf3c", nearTier: true },
-  { name: "mint", hex: "#5ff0a8", nearTier: true },
-  { name: "sky", hex: "#6cc8ff", nearTier: true },
-  { name: "violet", hex: "#c8a2ff", nearTier: true },
   { name: "mono", hex: "#e8ecef", nearTier: false },
   { name: "yellow", hex: "#ffdc43", nearTier: true },
-  { name: "leaf", hex: "#9cee5c", nearTier: false },
-  { name: "iris", hex: "#9eacff", nearTier: true },
-  { name: "orchid", hex: "#f08cff", nearTier: true },
 ] as const;
 
 const twoNames = `/* your stylesheet, as the foundation writes it */
@@ -323,8 +315,8 @@ export default async function ColorsPage({ params }: LangProps) {
       <DocHeader
         title={pick({ en: "Colours", zh: "颜色" })}
         lead={pick({
-          en: "zzzUI's colours are a short list of tokens: charcoal grounds and surfaces that climb in small steps, three greys for text, one bright accent with twelve presets, a yellow for focus, a red for danger and five rarity tiers. There is one set, dark, and no light counterpart.",
-          zh: "zzzUI 的颜色由一份简短的设计 token 清单构成：逐级略微变亮的炭灰底色与面板色、三档文字灰、一种可在十二个预设之间切换的强调色、表示焦点的黄色、表示危险的红色，以及五档稀有度。颜色只有一套暗色，没有对应的亮色版本。",
+          en: "zzzUI's colours are a short list of tokens: charcoal grounds and surfaces that climb in small steps, three greys for text, one bright accent with four presets, a yellow for focus, a red for danger and five rarity tiers. There is one set, dark, and no light counterpart.",
+          zh: "zzzUI 的颜色由一份简短的设计 token 清单构成：逐级略微变亮的炭灰底色与面板色、三档文字灰、一种可在四个预设之间切换的强调色、表示焦点的黄色、表示危险的红色，以及五档稀有度。颜色只有一套暗色，没有对应的亮色版本。",
         })}
       />
 
@@ -568,8 +560,8 @@ export default async function ColorsPage({ params }: LangProps) {
       <DocSection
         id="presets"
         title={pick({
-          en: "The twelve accent presets",
-          zh: "十二个强调色预设",
+          en: "The four accent presets",
+          zh: "四个强调色预设",
         })}
       >
         <Prose>
@@ -592,9 +584,9 @@ export default async function ColorsPage({ params }: LangProps) {
                 </p>
                 <ul>
                   <li>
-                    Ink text reads on every preset; magenta, the darkest, is the
-                    one at 7 : 1. Each also reads as text on the ground and on
-                    raised fills.
+                    Ink text reads on every preset; amber, the darkest, is at 12
+                    : 1. Each also reads as text on the ground and on raised
+                    fills.
                   </li>
                   <li>No red among them: red is danger.</li>
                   <li>
@@ -603,10 +595,10 @@ export default async function ColorsPage({ params }: LangProps) {
                     accent fill.
                   </li>
                   <li>
-                    Presets marked <em>near a tier</em> sit close to a rarity
-                    tier's hue. They are fine on most pages; on a screen that
-                    shows rarity, prefer lime, cyan, magenta, leaf or mono, so a
-                    tier is never mistaken for the accent.
+                    Presets marked <em>near a tier</em> sit close to the
+                    legendary tier's hue. They are fine on most pages; on a
+                    screen that shows rarity, prefer lime or mono, so a tier is
+                    never mistaken for the accent.
                   </li>
                 </ul>
               </>
@@ -627,7 +619,7 @@ export default async function ColorsPage({ params }: LangProps) {
                 </p>
                 <ul>
                   <li>
-                    每个预设上的墨黑文字都清晰可读，最暗的 magenta 为 7 :
+                    每个预设上的墨黑文字都清晰可读，最暗的 amber 为 12 :
                     1。各预设用作文字时，在底色和浮起色上也都清晰可读。
                   </li>
                   <li>预设中没有红色，因为红色表示危险。</li>
@@ -636,8 +628,8 @@ export default async function ColorsPage({ params }: LangProps) {
                     一样接近焦点框的黄色。焦点框内侧留有墨黑间隙，因此在强调色填充上依然可见。
                   </li>
                   <li>
-                    标有「近似稀有度色」的预设与某个稀有度档位的色相相近。多数页面上使用无妨；在显示稀有度的界面上，宜选用
-                    lime、cyan、magenta、leaf 或 mono，以免把档位误认为强调色。
+                    标有「近似稀有度色」的预设与传说档位的色相相近。多数页面上使用无妨；在显示稀有度的界面上，宜选用
+                    lime 或 mono，以免把档位误认为强调色。
                   </li>
                 </ul>
               </>

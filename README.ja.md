@@ -151,7 +151,7 @@ TanStack Start、React Router、Astro の場合は
 それぞれ個別にインストールできます。
 
 **基盤**には、トークン、モーションの時間設定、zzzUI 用に描いたアイコン 30 種、アクセントカラーの
-プリセット 12 種、5 段階のレアリティ、角丸のプリセット、RTL（右から左に書く言語）のレイアウト対応、コンポーネント共通の
+プリセット 4 種、5 段階のレアリティ、角丸のプリセット、RTL（右から左に書く言語）のレイアウト対応、コンポーネント共通の
 Hooks が含まれます。
 
 **ガイド**では、ゲームの設定メニュー、ダメージの残像を表示する HP バー、テーマ設定、アクセシビリティ、
@@ -170,8 +170,8 @@ Hooks が含まれます。
 
 ```tsx
 // 角のプリセット：none（デフォルト、斜め切り）、sm、md、lg、full
-// アクセントカラー：12 種のプリセット、または "custom" で任意の色
-<html lang="ja" data-zero-radius="md" data-zero-accent="cyan">
+// アクセントカラー：lime、amber、mono、yellow の 4 種、または "custom" で任意の色
+<html lang="ja" data-zero-radius="md" data-zero-accent="amber">
 ```
 
 詳しくは [Theming](https://zzzui.catforest.dev/docs/guides/theme-tokens)、

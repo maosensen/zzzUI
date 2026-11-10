@@ -739,6 +739,13 @@ in the style picked from four tried in the studio (the sheen).
   worked out from one number so its timeline pauses and scrubs. The home page's first slot is that
   block and the first screen's backdrop is a lattice that follows the pointer. A new family of
   effects, if it grows, builds on this engine rather than beside it.
+- **Four accents, not twelve** (2026-11-10): the author kept lime, amber, mono and yellow and
+  dropped cyan, magenta, mint, sky, violet, leaf, iris and orchid from the foundation, the Accent
+  switch and the Accent picker. Any other colour is still a custom accent (the picker, or
+  `data-zero-accent="custom"`), held to 7 : 1 against ink; the four presets are all above 12 : 1.
+  Amber and yellow sit near the legendary tier, so a screen that shows rarity uses lime or mono. A
+  remembered choice of a removed preset falls back to the default. The first screen quotes the
+  number of charts where it quoted the number of accents.
 
 ## The look is ours
 

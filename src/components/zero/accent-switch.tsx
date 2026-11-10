@@ -9,17 +9,17 @@ import { cn } from "@/lib/zero/cn";
  * Chooses the accent: a row of small slabs, one per preset in the foundation (tokens.css), each
  * filled with its colour. The chosen one is framed in white with an ink gap; focus frames in the
  * yellow. It is a radio group, so the arrow keys move between them. `accents` picks which presets
- * the row offers (all twelve by default). The choice is written as data-zero-accent on <html> (or
+ * the row offers (all four by default). The choice is written as data-zero-accent on <html> (or
  * on `target`, for one part of a page) and remembered in localStorage under `storageKey` (null to
  * forget). Put AccentScript in <head> so a remembered accent is on the page before it paints, not
  * after it hydrates. For many colours in little room, and a colour of your own, use AccentPicker.
  *
  *   <AccentSwitch />                                     the whole page, remembered
- *   <AccentSwitch accents={["lime", "cyan", "mono"]} />  three of the twelve
+ *   <AccentSwitch accents={["lime", "mono"]} />          two of the four
  *   <AccentSwitch target={() => box.current} storageKey={null} />
  *
  * An accent is a preset's name or a colour of your own, "#rrggbb". Your own must keep ink text on
- * it legible (MIN_CONTRAST, the presets' own floor); `accentContrast` measures it.
+ * it legible (MIN_CONTRAST, 7 : 1); `accentContrast` measures it.
  *
  * What the switch and the picker say (the presets' names, the picker's title and notes) is in
  * English by default, `accentLabels`; pass any part of it as `labels` to say it otherwise.
@@ -27,23 +27,15 @@ import { cn } from "@/lib/zero/cn";
 
 const ACCENTS = [
   { value: "lime", label: "Lime" },
-  { value: "cyan", label: "Cyan" },
-  { value: "magenta", label: "Magenta" },
   { value: "amber", label: "Amber" },
-  { value: "mint", label: "Mint" },
-  { value: "sky", label: "Sky" },
-  { value: "violet", label: "Violet" },
   { value: "mono", label: "Mono" },
   { value: "yellow", label: "Yellow" },
-  { value: "leaf", label: "Leaf" },
-  { value: "iris", label: "Iris" },
-  { value: "orchid", label: "Orchid" },
 ] as const;
 
 type AccentPreset = (typeof ACCENTS)[number]["value"];
 type Accent = AccentPreset | `#${string}`;
 
-/** Ink text on an accent must reach this ratio: magenta, the darkest preset, is 7 : 1. */
+/** Ink text on a colour of your own must reach this ratio (the presets are all above 12 : 1). */
 const MIN_CONTRAST = 7;
 const INK = "#0a0a0a";
 
@@ -252,7 +244,7 @@ function AccentSwitch({
   ...options
 }: AccentOptions & {
   className?: string;
-  /** Which presets to offer, in the foundation's order; all twelve when omitted. */
+  /** Which presets to offer, in the foundation's order; all four when omitted. */
   accents?: readonly AccentPreset[];
   /** The presets' names in another language (`names`); the rest of AccentLabels is the picker's. */
   labels?: AccentLabelsInput;

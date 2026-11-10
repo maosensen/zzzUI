@@ -22,6 +22,14 @@ All notable changes to zzzUI are documented here. The format is based on
 
 ### Changed
 
+- **Four accent presets, not twelve**: lime, amber, mono and yellow stay.
+  Cyan, magenta, mint, sky, violet, leaf, iris and orchid are gone from the
+  foundation, the Accent switch and the Accent picker. To keep one, set it as
+  a custom accent (`data-zero-accent="custom"` with `--zero-accent` and
+  `--color-zero-accent`), or pick it in the Accent picker: cyan `#2ee6d6`,
+  magenta `#ff5daf`, mint `#5ff0a8`, sky `#6cc8ff`, violet `#c8a2ff`, leaf
+  `#9cee5c`, iris `#9eacff`, orchid `#f08cff`. A remembered choice of a
+  removed preset falls back to the default.
 - The home page opens on the Loading screen, and a lattice follows the
   pointer behind the first screen.
 

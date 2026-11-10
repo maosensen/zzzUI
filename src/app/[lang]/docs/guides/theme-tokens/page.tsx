@@ -29,7 +29,7 @@ const accent = `:root {
   --zero-accent-lo: color-mix(in oklab, #2ee6d6, black 18%); /* pressed */
 }`;
 
-const preset = `<html lang="en" data-zero-accent="cyan" suppressHydrationWarning>
+const preset = `<html lang="en" data-zero-accent="amber" suppressHydrationWarning>
   <head>
     <AccentScript />  {/* applies a remembered choice before paint */}
   </head>
@@ -262,34 +262,29 @@ export default async function ThemeTokensGuide({ params }: LangProps) {
             en: (
               <p>
                 The quickest way to change the accent is a preset: set{" "}
-                <code>data-zero-accent</code> to one of twelve (
-                <code>lime</code>, <code>cyan</code>, <code>magenta</code>,{" "}
-                <code>amber</code>, <code>mint</code>, <code>sky</code>,{" "}
-                <code>violet</code>, <code>mono</code>, <code>yellow</code>,{" "}
-                <code>leaf</code>, <code>iris</code>, <code>orchid</code>) on{" "}
+                <code>data-zero-accent</code> to one of four (<code>lime</code>,{" "}
+                <code>amber</code>, <code>mono</code>, <code>yellow</code>) on{" "}
                 <code>&lt;html&gt;</code>, or on any element to recolour only
                 what is inside it. The{" "}
                 <Link href={link("/docs/accent-switch")}>Accent switch</Link>{" "}
                 and the{" "}
                 <Link href={link("/docs/accent-picker")}>Accent picker</Link>{" "}
                 let visitors choose one and remember it; the picker also takes a
-                colour of their own. Every preset keeps ink readable on it at 7
-                : 1, and red stays out, since it means danger.
+                colour of their own. Every preset keeps ink readable on it at 12
+                : 1 or more, and red stays out, since it means danger.
               </p>
             ),
             zh: (
               <p>
                 更换强调色最快的方式是使用预设：在 <code>&lt;html&gt;</code>{" "}
-                上把 <code>data-zero-accent</code> 设为十二个预设之一（
-                <code>lime</code>、<code>cyan</code>、<code>magenta</code>、
-                <code>amber</code>、<code>mint</code>、<code>sky</code>、
-                <code>violet</code>、<code>mono</code>、<code>yellow</code>、
-                <code>leaf</code>、<code>iris</code>、<code>orchid</code>
+                上把 <code>data-zero-accent</code> 设为四个预设之一（
+                <code>lime</code>、<code>amber</code>、<code>mono</code>、
+                <code>yellow</code>
                 ）；设在其他元素上，则只改变该元素内部的颜色。
                 <Link href={link("/docs/accent-switch")}>Accent switch</Link> 和{" "}
                 <Link href={link("/docs/accent-picker")}>Accent picker</Link>{" "}
                 让访客自行选择，并保存所选结果，Accent picker
-                还支持自定义颜色。每个预设上的墨黑文字对比度都达到 7 :
+                还支持自定义颜色。每个预设上的墨黑文字对比度都不低于 12 :
                 1，清晰可读；红色不在预设之列，因为它表示危险。
               </p>
             ),

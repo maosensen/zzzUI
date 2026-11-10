@@ -129,9 +129,9 @@ function Dial({
 /** Accents to try: each bright enough to keep ink legible on it. */
 const accents = {
   lime: "#cde31c",
-  cyan: "#2ee6d6",
-  amber: "#ffb020",
-  magenta: "#ff5daf",
+  amber: "#ffbf3c",
+  mono: "#e8ecef",
+  yellow: "#ffdc43",
 } as const;
 
 /** The corner presets (tokens.css): cut on the slant, then rounder and rounder. */

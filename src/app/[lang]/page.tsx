@@ -16,6 +16,7 @@ import { Stage } from "./_showcase/stage";
 import { CopyPrompt } from "./_site/copy-prompt";
 import { SiteHeader } from "./_site/site-header";
 import { CodeBlock } from "./docs/_components/code-block";
+import { CHART_TYPES } from "./docs/charts/_catalog";
 
 /*
  * The showcase, laid out as a game's loadout screen: the first screen picks a block and shows it
@@ -51,6 +52,9 @@ const rules = [
 
 const install = `pnpm dlx shadcn@latest registry add @zzzui=${REGISTRY_URL}
 pnpm dlx shadcn@latest add @zzzui/button @zzzui/tabs @zzzui/hud`;
+
+/** How many charts the gallery holds: the count the first screen quotes. */
+const charts = CHART_TYPES.reduce((n, type) => n + type.charts.length, 0);
 
 const frameworks = [
   "Next",
@@ -148,8 +152,8 @@ export default async function Home({ params }: LangProps) {
                 </div>
                 <p className="font-bold font-zero text-zero-text-3 text-zero-xs italic">
                   {pick({
-                    en: `${counts.components} components · ${counts.blocks} blocks · 12 accents · MIT`,
-                    zh: `${counts.components} 个组件 · ${counts.blocks} 个代码块 · 12 种强调色 · MIT`,
+                    en: `${counts.components} components · ${counts.blocks} blocks · ${charts} charts · MIT`,
+                    zh: `${counts.components} 个组件 · ${counts.blocks} 个代码块 · ${charts} 个图表 · MIT`,
                   })}
                 </p>
               </div>

@@ -135,7 +135,7 @@ React Router 或 Astro 时，见[其他框架](https://zzzui.catforest.dev/zh/do
 **图表**：59 个 zzzUI 风格的 Recharts 图表，分为面积图、柱状图、折线图、饼图、雷达图、径向图和提示框
 七类，每个图表都可以单独安装。
 
-**地基**：设计 token、动效时长、30 个为 zzzUI 绘制的图标、12 种强调色预设、五档稀有度、圆角预设、
+**地基**：设计 token、动效时长、30 个为 zzzUI 绘制的图标、四种强调色预设、五档稀有度、圆角预设、
 从右到左排版支持，以及组件共用的 Hooks。
 
 **指南**：游戏设置菜单、带伤害残影的血条、主题、无障碍、动效、表单、多语言和组件组合。
@@ -152,8 +152,8 @@ React Router 或 Astro 时，见[其他框架](https://zzzui.catforest.dev/zh/do
 
 ```tsx
 // 圆角预设：none（默认，斜切）、sm、md、lg、full
-// 强调色：12 种预设，或用 "custom" 指定自己的颜色
-<html lang="zh-CN" data-zero-radius="md" data-zero-accent="cyan">
+// 强调色：lime、amber、mono、yellow 四种预设，或用 "custom" 指定自己的颜色
+<html lang="zh-CN" data-zero-radius="md" data-zero-accent="amber">
 ```
 
 详见[主题](https://zzzui.catforest.dev/zh/docs/guides/theme-tokens)、

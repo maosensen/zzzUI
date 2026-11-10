@@ -18,8 +18,8 @@ export default async function AccentSwitchPage({ params }: LangProps) {
       <DocHeader
         title="Accent switch"
         lead={pick({
-          en: "Switch zzzUI's accent colour at runtime: twelve presets that keep ink readable on them, chosen with a row of swatches and remembered across visits.",
-          zh: "在运行时切换 zzzUI 的强调色。12 种预设上的墨黑文字均清晰可读，通过一排色块选取，再次访问时沿用上次的选择。",
+          en: "Switch zzzUI's accent colour at runtime: four presets that keep ink readable on them, chosen with a row of swatches and remembered across visits.",
+          zh: "在运行时切换 zzzUI 的强调色。四种预设上的墨黑文字均清晰可读，通过一排色块选取，再次访问时沿用上次的选择。",
         })}
       />
       <DocSection id="install">
@@ -29,8 +29,8 @@ export default async function AccentSwitchPage({ params }: LangProps) {
         <Demo
           file="accent-switch-preview"
           title={pick({
-            en: "Five presets, recolouring one part of a page",
-            zh: "五种预设，为页面局部换色",
+            en: "The four presets, recolouring one part of a page",
+            zh: "四种预设，为页面局部换色",
           })}
         >
           <AccentSwitchPreview />
@@ -44,19 +44,16 @@ export default async function AccentSwitchPage({ params }: LangProps) {
                 <p>
                   The presets are in the foundation: set{" "}
                   <code>data-zero-accent</code> to <code>lime</code> (the
-                  default), <code>cyan</code>, <code>magenta</code>,{" "}
-                  <code>amber</code>, <code>mint</code>, <code>sky</code>,{" "}
-                  <code>violet</code>, <code>mono</code>, <code>yellow</code>,{" "}
-                  <code>leaf</code>, <code>iris</code> or <code>orchid</code> on{" "}
-                  <code>&lt;html&gt;</code> for the whole page, or on any
-                  element for what is inside it. Each keeps ink text on it at 7
-                  : 1 or more (magenta, the darkest, is 7 : 1). Red stays out,
-                  since it means danger. Yellow sits near the focus frame&apos;s
-                  yellow, as lime does; the frame keeps an ink gap inside it, so
-                  it still shows on an accent fill. Several sit near a rarity
-                  tier&apos;s hue: on a screen that shows rarity, prefer lime,
-                  cyan, magenta, leaf or mono, so a tier is never mistaken for
-                  the accent.
+                  default), <code>amber</code>, <code>mono</code> or{" "}
+                  <code>yellow</code> on <code>&lt;html&gt;</code> for the whole
+                  page, or on any element for what is inside it. Each keeps ink
+                  text on it at 12 : 1 or more (amber, the darkest, is 12 : 1).
+                  Red stays out, since it means danger. Yellow sits near the
+                  focus frame&apos;s yellow, as lime does; the frame keeps an
+                  ink gap inside it, so it still shows on an accent fill. Amber
+                  and yellow sit near the legendary tier&apos;s hue: on a screen
+                  that shows rarity, prefer lime or mono, so a tier is never
+                  mistaken for the accent.
                 </p>
                 <p>
                   AccentSwitch writes that attribute (on{" "}
@@ -67,10 +64,10 @@ export default async function AccentSwitchPage({ params }: LangProps) {
                   between the swatches, and each is named. <code>accents</code>{" "}
                   picks which presets the row offers. Put{" "}
                   <code>AccentScript</code> in <code>&lt;head&gt;</code> so a
-                  remembered accent is on the page before it paints. For all
-                  twelve in little room, or a colour of your own, use the{" "}
-                  <a href={link("/docs/accent-picker")}>Accent picker</a>; the
-                  two keep the accent the same way.
+                  remembered accent is on the page before it paints. For the
+                  same choice in a small button, or a colour of your own, use
+                  the <a href={link("/docs/accent-picker")}>Accent picker</a>.
+                  The two keep the accent the same way.
                 </p>
                 <p>
                   Corners switch the same way, with a preset:{" "}
@@ -89,15 +86,13 @@ export default async function AccentSwitchPage({ params }: LangProps) {
                 <p>
                   预设定义在地基中：在 <code>&lt;html&gt;</code> 上将{" "}
                   <code>data-zero-accent</code> 设为 <code>lime</code>（默认）、
-                  <code>cyan</code>、<code>magenta</code>、<code>amber</code>、
-                  <code>mint</code>、<code>sky</code>、<code>violet</code>、
-                  <code>mono</code>、<code>yellow</code>、<code>leaf</code>、
-                  <code>iris</code> 或 <code>orchid</code>
+                  <code>amber</code>、<code>mono</code> 或 <code>yellow</code>
                   ，作用于整个页面；设在任意元素上，则只作用于该元素内部。每种预设上的墨黑文字对比度都不低于
-                  7 : 1（最暗的 magenta 恰为 7 :
+                  12 : 1（最暗的 amber 为 12 :
                   1）。红色不在其中，因为它表示危险。yellow 与 lime
-                  都接近焦点框的黄色；焦点框内侧留有一道墨黑间隙，因此在强调色填充上依然可见。另有几种预设与某个稀有度档位的色相相近：在显示稀有度的界面上，宜选用
-                  lime、cyan、magenta、leaf 或 mono，以免把档位误认为强调色。
+                  都接近焦点框的黄色；焦点框内侧留有一道墨黑间隙，因此在强调色填充上依然可见。amber
+                  与 yellow 和传说档位的色相相近：在显示稀有度的界面上，宜选用
+                  lime 或 mono，以免把档位误认为强调色。
                 </p>
                 <p>
                   AccentSwitch 负责写入这个属性（写在 <code>&lt;html&gt;</code>{" "}
@@ -107,8 +102,7 @@ export default async function AccentSwitchPage({ params }: LangProps) {
                   时，选择仅在本次页面浏览中生效。它是一个单选组：可用方向键在色块之间切换，每个色块都有可访问名称。
                   <code>accents</code> 决定这一排提供哪些预设。将{" "}
                   <code>AccentScript</code> 置于 <code>&lt;head&gt;</code>{" "}
-                  中，已保存的强调色即可在页面绘制之前生效。空间不足以容纳全部
-                  12 种预设，或需要自定义颜色时，请改用{" "}
+                  中，已保存的强调色即可在页面绘制之前生效。希望把选择收进一个小按钮，或需要自定义颜色时，请改用{" "}
                   <a href={link("/docs/accent-picker")}>Accent picker</a>
                   ；两者保存强调色的方式相同。
                 </p>
@@ -144,7 +138,7 @@ export default async function AccentSwitchPage({ params }: LangProps) {
             {
               name: "accents",
               type: "AccentPreset[]",
-              default: pick({ en: "all twelve", zh: "全部 12 种" }),
+              default: pick({ en: "all four", zh: "全部四种" }),
               description: pick({
                 en: "Which presets the row offers.",
                 zh: "这一排提供哪些预设。",

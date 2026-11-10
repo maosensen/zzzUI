@@ -312,7 +312,7 @@ import type { AccentLabelsInput } from "@/components/zero/accent-switch";
 import { Slider } from "@/components/zero/slider";
 
 const accent: AccentLabelsInput = {
-  names: { lime: "青柠", cyan: "青色", magenta: "品红" },
+  names: { lime: "青柠", amber: "琥珀", mono: "单色" },
   trigger: (label, name) => \`\${label}：\${name}\`,
   title: "强调色",
   own: "自定义",

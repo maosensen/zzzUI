@@ -18,8 +18,8 @@ export default async function AccentPickerPage({ params }: LangProps) {
       <DocHeader
         title="Accent picker"
         lead={pick({
-          en: "A theme colour picker for React in a small button: the accent in use as a swatch, opening on twelve presets and a colour of your own, kept legible and remembered across visits.",
-          zh: "以小按钮呈现的 React 主题色（强调色）选择器。按钮以色块显示当前强调色，打开后可从 12 种预设中选择，也可以自定义颜色；所选颜色上的文字始终清晰可读，并在再次访问时保留。",
+          en: "A theme colour picker for React in a small button: the accent in use as a swatch, opening on four presets and a colour of your own, kept legible and remembered across visits.",
+          zh: "以小按钮呈现的 React 主题色（强调色）选择器。按钮以色块显示当前强调色，打开后可从四种预设中选择，也可以自定义颜色；所选颜色上的文字始终清晰可读，并在再次访问时保留。",
         })}
       />
       <DocSection id="install">
@@ -116,7 +116,7 @@ export default async function AccentPickerPage({ params }: LangProps) {
             {
               name: "accents",
               type: "AccentPreset[]",
-              default: pick({ en: "all twelve", zh: "全部 12 种" }),
+              default: pick({ en: "all four", zh: "全部四种" }),
               description: pick({
                 en: "Which presets to offer.",
                 zh: "提供哪些预设。",

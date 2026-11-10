@@ -35,7 +35,7 @@ import { cn } from "@/lib/zero/cn";
  * target, storageKey, value), so it pairs with AccentScript in <head>.
  *
  *   <AccentPicker />                                   the whole page, remembered
- *   <AccentPicker accents={["lime", "sky"]} custom={false} />
+ *   <AccentPicker accents={["lime", "mono"]} custom={false} />
  *   <AccentPicker labels={{ title: "强调色", own: "自定义" }} />   any part of accentLabels
  */
 
@@ -129,7 +129,7 @@ function AccentPicker({
   ...options
 }: AccentOptions & {
   className?: string;
-  /** Which presets to offer; all twelve when omitted. */
+  /** Which presets to offer; all four when omitted. */
   accents?: readonly AccentPreset[];
   /** Offer a colour of your own. */
   custom?: boolean;

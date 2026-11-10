@@ -9,17 +9,9 @@ import { usePick } from "@/lib/i18n/client";
 const zh: AccentLabelsInput = {
   names: {
     lime: "青柠",
-    cyan: "青色",
-    magenta: "品红",
     amber: "琥珀",
-    mint: "薄荷",
-    sky: "天蓝",
-    violet: "紫罗兰",
     mono: "单色",
     yellow: "黄色",
-    leaf: "叶绿",
-    iris: "鸢尾蓝",
-    orchid: "兰紫",
   },
   trigger: (label, name) => `${label}：${name}`,
   title: "强调色",
