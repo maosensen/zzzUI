@@ -10,6 +10,7 @@ import {
 } from "react";
 import { Hud } from "@/components/blocks/hud";
 import { Leaderboard } from "@/components/blocks/leaderboard";
+import { LoadingScreen } from "@/components/blocks/loading-screen";
 import { PauseMenu } from "@/components/blocks/pause-menu";
 import { SettingsMenu } from "@/components/blocks/settings-menu";
 import { TitleScreen } from "@/components/blocks/title-screen";
@@ -35,6 +36,16 @@ type Slot = {
 };
 
 const slots: Slot[] = [
+  {
+    slug: "loading-screen",
+    name: "Loading screen",
+    line: {
+      en: "Four stages on a live lattice; pause it, drag the timeline, play it again.",
+      zh: "四个阶段的点阵演出，可以暂停、拖动时间轴、重新播放。",
+    },
+    parts: ["lattice", "loader", "progress", "slider"],
+    block: <LoadingScreen />,
+  },
   {
     slug: "title-screen",
     name: "Title screen",
@@ -194,7 +205,7 @@ export function Stage({ lead }: { lead: ReactNode }) {
                 className={`grid min-w-0 place-items-center [grid-area:1/1] ${
                   selected
                     ? "animate-stage-in motion-reduce:animate-none"
-                    : "invisible"
+                    : "invisible [&_*]:invisible!"
                 }`}
               >
                 {item.block}

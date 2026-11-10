@@ -29,9 +29,10 @@ through a coding agent.
 [AI agents](https://zzzui.catforest.dev/docs/ai) ·
 [Changelog](https://zzzui.catforest.dev/docs/changelog)
 
-- **81 components, 11 blocks, 59 charts, 30 icons.** The usual parts (forms, overlays, tables,
+- **83 components, 12 blocks, 59 charts, 30 icons.** The usual parts (forms, overlays, tables,
   menus, chat) and the parts only a game needs: gauges that leave a damage trail, a hotbar,
-  cut-ins, objectives, a reward track, a radial menu.
+  cut-ins, objectives, a reward track, a radial menu, and a lattice of slant-cut cells that
+  follows the pointer.
 - **Code you own.** shadcn copies each file into your project. Change anything; nothing updates
   it behind your back.
 - **One angle runs the whole look.** Every cut comes from one token, `--zero-slant`. Change it
@@ -131,12 +132,12 @@ Every docs page also has **Copy as Markdown** and **Open in Claude / ChatGPT** a
 | Disclosure and toggles | 5 | Accordion, Collapsible, Toggle, Toggle group, Separator |
 | Commands | 5 | Command, Combobox, Context menu, Menubar, Hover card |
 | More inputs | 7 | Input OTP, Input group, Button group, Native select, Kbd, Label, Calendar |
-| Layout and the rest | 7 | Item, Empty, Scroll area, Aspect ratio, Spinner, Resizable, Masonry |
+| Layout and the rest | 8 | Item, Empty, Scroll area, Aspect ratio, Spinner, Loader, Resizable, Masonry |
 | Chat | 8 | Message, Bubble, Marker, Attachment, Code block, Trace, Message scroller, Questionnaire |
-| Game | 14 | Gauge, Inventory, Hold button, Counter, Objectives, Dialogue, Compass, Radial menu, Reward track… |
+| Game | 15 | Lattice, Gauge, Inventory, Hold button, Counter, Objectives, Dialogue, Compass, Radial menu, Reward track… |
 
 **Blocks**, whole screens in one file each, installed with one command: title screen, settings
-menu, pause menu, mission briefing, character select, loadout, leaderboard, HUD, community feed,
+menu, loading screen, pause menu, mission briefing, character select, loadout, leaderboard, HUD, community feed,
 level rewards and daily schedule.
 
 **Charts**: 59 Recharts charts in zzzUI's look, in seven kinds (area, bar, line, pie, radar,

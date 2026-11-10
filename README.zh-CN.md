@@ -28,8 +28,8 @@
 [AI 编程助手](https://zzzui.catforest.dev/zh/docs/ai) ·
 [更新日志](https://zzzui.catforest.dev/zh/docs/changelog)
 
-- **81 个组件、11 个代码块、59 个图表、30 个图标。** 既有表单、浮层、表格、菜单、聊天这类常用组件，
-  也有只在游戏里用得上的：会留下伤害残影的数值条、快捷栏、横幅、任务目标、奖励进度、环形菜单。
+- **83 个组件、12 个代码块、59 个图表、30 个图标。** 既有表单、浮层、表格、菜单、聊天这类常用组件，
+  也有只在游戏里用得上的：会留下伤害残影的数值条、快捷栏、横幅、任务目标、奖励进度、环形菜单，以及跟随指针的斜切点阵。
 - **代码归你所有。** shadcn 把每个文件复制到项目里：可以随意修改，也不会在背后被悄悄更新。
 - **一个角度决定整体观感。** 所有切角都出自同一个设计 token `--zero-slant`。修改这个值，按钮、标签页、
   输入框和徽章的切角会随之一起变化，描边依然粗细均匀。
@@ -125,11 +125,11 @@ React Router 或 Astro 时，见[其他框架](https://zzzui.catforest.dev/zh/do
 | 展开与切换 | 5 | Accordion、Collapsible、Toggle、Toggle group、Separator |
 | 命令 | 5 | Command、Combobox、Context menu、Menubar、Hover card |
 | 更多输入 | 7 | Input OTP、Input group、Button group、Native select、Kbd、Label、Calendar |
-| 布局及其他 | 7 | Item、Empty、Scroll area、Aspect ratio、Spinner、Resizable、Masonry |
+| 布局及其他 | 8 | Item、Empty、Scroll area、Aspect ratio、Spinner、Loader、Resizable、Masonry |
 | 聊天 | 8 | Message、Bubble、Marker、Attachment、Code block、Trace、Message scroller、Questionnaire |
-| 游戏 | 14 | Gauge、Inventory、Hold button、Counter、Objectives、Dialogue、Compass、Radial menu、Reward track 等 |
+| 游戏 | 15 | Lattice、Gauge、Inventory、Hold button、Counter、Objectives、Dialogue、Compass、Radial menu、Reward track 等 |
 
-**代码块**：每个都是一整屏界面，写在一个文件里，一条命令即可安装。包括标题界面、设置菜单、暂停菜单、
+**代码块**：每个都是一整屏界面，写在一个文件里，一条命令即可安装。包括标题界面、设置菜单、加载界面、暂停菜单、
 任务简报、角色选择、装备配置、排行榜、HUD、社区动态、等级奖励和每日日程。
 
 **图表**：59 个 zzzUI 风格的 Recharts 图表，分为面积图、柱状图、折线图、饼图、雷达图、径向图和提示框

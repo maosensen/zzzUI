@@ -49,6 +49,8 @@ export type LatticeOptions = {
   mask?: Mask;
   speed: number;
   paused: boolean;
+  /** Drive the clock yourself, in seconds: the lattice shows this moment and does not run. */
+  time?: number;
   /** Follow the pointer and make ripples. */
   interactive: boolean;
   /** Draw the unlit cells too, as a faint grid. */
@@ -93,6 +95,8 @@ class Instance {
   lastRipple = { x: -1e9, y: -1e9 };
   /** The clock: it only runs while the lattice is drawn, so a pause holds the frame. */
   clock = 0;
+  /** The moment last drawn: the clock, or the time it was given. */
+  now = 0;
   frame = 0;
   dirty = true;
   /** Its options changed: a lattice standing still has to be drawn again. */
@@ -151,7 +155,7 @@ class Instance {
   ripple(x: number, y: number) {
     const [u, v] = this.toLattice(x, y);
     this.lastRipple = { x, y };
-    this.ripples.push({ u, v, born: this.clock });
+    this.ripples.push({ u, v, born: this.now });
     if (this.ripples.length > 8) this.ripples.shift();
   }
 
@@ -264,11 +268,15 @@ class Instance {
   }
 
   draw(dt: number, still: boolean) {
-    if (!this.options.paused && !still) this.clock += dt * this.options.speed;
-    const t = still ? 0.62 : this.clock;
+    const { options } = this;
+    // a lattice with no box yet (hidden, or not laid out) has nothing to draw on
+    if (!this.width || !this.height) return;
+    if (!options.paused && !still) this.clock += dt * options.speed;
+    const t = options.time ?? (still ? 0.62 : this.clock);
+    this.now = t;
     this.ripples = this.ripples.filter((r) => t - r.born < 2.4);
 
-    const { ctx, cells, at, options } = this;
+    const { ctx, cells, at } = this;
     const scene: Scene = {
       t,
       pointer: still ? { u: 0, v: 0, on: false } : this.pointer,

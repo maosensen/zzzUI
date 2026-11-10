@@ -23,6 +23,8 @@ type LatticeProps = Omit<ComponentProps<"canvas">, "children"> & {
   mask?: MaskName | Mask;
   speed?: number;
   paused?: boolean;
+  /** Drive the clock yourself, in seconds, to scrub a motion or tie it to a scene. */
+  time?: number;
   /** Follow the pointer and ripple where it goes. */
   interactive?: boolean;
   /** Show the unlit cells as a faint grid. */
@@ -42,6 +44,7 @@ function Lattice({
   mask,
   speed = 1,
   paused = false,
+  time,
   interactive = false,
   rest = true,
   bleed = false,
@@ -56,6 +59,7 @@ function Lattice({
     pitch,
     speed,
     paused,
+    time,
     interactive,
     rest,
     bleed,
@@ -82,6 +86,7 @@ function Lattice({
     pitch,
     speed,
     paused,
+    time,
     interactive,
     rest,
     bleed,

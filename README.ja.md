@@ -32,9 +32,10 @@
 
 ※ ドキュメントサイトは英語と中国語のみで、日本語で読めるのはこの README だけです。
 
-- **コンポーネント 81、ブロック 11、チャート 59、アイコン 30。** フォーム、オーバーレイ、テーブル、
+- **コンポーネント 83、ブロック 12、チャート 59、アイコン 30。** フォーム、オーバーレイ、テーブル、
   メニュー、チャットといった定番に加えて、ゲームならではの部品もそろっています（ダメージの
-  残像を表示するゲージ、ホットバー、カットイン、目標リスト、報酬トラック、ラジアルメニューなど）。
+  残像を表示するゲージ、ホットバー、カットイン、目標リスト、報酬トラック、ラジアルメニュー、
+  ポインターに追従する斜めカットのドット格子など）。
 - **コードは自分のものです。** shadcn が各ファイルをプロジェクトにコピーするので、自由に書き換えられ、
   知らないうちに更新されることもありません。
 - **角度ひとつで全体の見た目が決まります。** 斜めのカットはすべて 1 つのトークン `--zero-slant` で
@@ -137,13 +138,13 @@ TanStack Start、React Router、Astro の場合は
 | Disclosure and toggles | 5 | Accordion、Collapsible、Toggle、Toggle group、Separator |
 | Commands | 5 | Command、Combobox、Context menu、Menubar、Hover card |
 | More inputs | 7 | Input OTP、Input group、Button group、Native select、Kbd、Label、Calendar |
-| Layout and the rest | 7 | Item、Empty、Scroll area、Aspect ratio、Spinner、Resizable、Masonry |
+| Layout and the rest | 8 | Item、Empty、Scroll area、Aspect ratio、Spinner、Loader、Resizable、Masonry |
 | Chat | 8 | Message、Bubble、Marker、Attachment、Code block、Trace、Message scroller、Questionnaire |
-| Game | 14 | Gauge、Inventory、Hold button、Counter、Objectives、Dialogue、Compass、Radial menu、Reward track など |
+| Game | 15 | Lattice、Gauge、Inventory、Hold button、Counter、Objectives、Dialogue、Compass、Radial menu、Reward track など |
 
 **ブロック**は画面ひとつ分を 1 ファイルにまとめたもので、コマンド一行でインストールできます。
-タイトル画面、設定メニュー、ポーズメニュー、ミッションブリーフィング、キャラクター選択、ロードアウト、
-リーダーボード、HUD、コミュニティフィード、レベル報酬、デイリースケジュールの 11 種類です。
+タイトル画面、設定メニュー、ローディング画面、ポーズメニュー、ミッションブリーフィング、キャラクター選択、ロードアウト、
+リーダーボード、HUD、コミュニティフィード、レベル報酬、デイリースケジュールの 12 種類です。
 
 **チャート**は zzzUI の見た目に合わせた Recharts のチャート 59 種類です。面グラフ、棒グラフ、
 折れ線グラフ、円グラフ、レーダーチャート、ラジアルチャート、ツールチップの 7 系統に分かれ、

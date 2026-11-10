@@ -926,6 +926,20 @@ const registry = {
       [dep("badge"), dep("icon-chevron-right"), dep("kbd")],
     ),
     block(
+      "loading-screen",
+      "Loading screen",
+      "A game loading screen block for React: four stages on a lattice backdrop, a progress bar that stalls and jumps, a tip per stage, and a timeline you can pause and scrub.",
+      [
+        dep("button"),
+        dep("icon-check"),
+        dep("kbd"),
+        dep("lattice"),
+        dep("loader"),
+        dep("progress"),
+        dep("slider"),
+      ],
+    ),
+    block(
       "pause-menu",
       "Pause menu",
       "A game pause menu block for React: the run's stats, resume, settings and map, and hold-to-abandon, toggled with Escape.",

@@ -55,6 +55,14 @@ const blocks = [
     line: { en: "The name, a menu, the news.", zh: "游戏名、主菜单与公告。" },
   },
   {
+    href: "/docs/blocks/loading-screen",
+    title: "Loading screen",
+    line: {
+      en: "Four stages on a lattice, and a timeline to scrub.",
+      zh: "四个阶段的点阵演出，时间轴可以拖动。",
+    },
+  },
+  {
     href: "/docs/blocks/pause-menu",
     title: "Pause menu",
     line: {
@@ -104,8 +112,8 @@ export default async function BlocksPage({ params }: LangProps) {
       <DocHeader
         title={pick({ en: "Blocks", zh: "代码块" })}
         lead={pick({
-          en: "Whole game screens built from zzzUI's components, installed with one command: a title screen, a settings menu, a pause menu, a mission briefing, a character select, a loadout, a leaderboard, a HUD, a community feed, level rewards and a daily schedule.",
-          zh: "由 zzzUI 组件组合而成的完整游戏界面，一条命令即可安装：标题画面、设置菜单、暂停菜单、任务简报、角色选择、装备配置、排行榜、HUD、社区留言板、等级奖励与每日日程。",
+          en: "Whole game screens built from zzzUI's components, installed with one command: a title screen, a loading screen, a settings menu, a pause menu, a mission briefing, a character select, a loadout, a leaderboard, a HUD, a community feed, level rewards and a daily schedule.",
+          zh: "由 zzzUI 组件组合而成的完整游戏界面，一条命令即可安装：标题画面、加载界面、设置菜单、暂停菜单、任务简报、角色选择、装备配置、排行榜、HUD、社区留言板、等级奖励与每日日程。",
         })}
       />
       <DocSection

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { buttonVariants } from "@/components/zero/button";
 import { ArrowRightIcon } from "@/components/zero/icons";
+import { Lattice } from "@/components/zero/lattice";
 import { Tabs, TabsList, TabsPanel, TabsTab } from "@/components/zero/tabs";
 import { SETUP_PROMPT } from "@/lib/agent-prompt";
 import { enter, type LangProps, link, pick } from "@/lib/i18n/server";
@@ -74,7 +75,15 @@ export default async function Home({ params }: LangProps) {
         className="pointer-events-none absolute inset-x-0 top-0 h-[min(100svh,64rem)] overflow-hidden [mask-image:linear-gradient(to_bottom,black_60%,transparent)]"
       >
         <div className="absolute inset-y-0 left-0 right-[calc(-1*var(--zero-drift-step))] animate-zero-drift bg-(image:--zero-hatch) motion-reduce:animate-none" />
-        <div className="pattern absolute inset-0 opacity-70" />
+        {/* the lattice follows the pointer across the first screen, behind everything */}
+        <Lattice
+          motion="terrain"
+          pitch={16}
+          bleed
+          interactive
+          rest={false}
+          className="absolute inset-0 size-full opacity-45"
+        />
       </div>
 
       <SiteHeader

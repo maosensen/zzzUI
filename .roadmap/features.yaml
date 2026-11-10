@@ -930,6 +930,14 @@ features:
   - id: lattice
     title: 点阵场 Lattice(斜切点阵引擎、Loader、活背景)
     area: 组件
-    status: doing
+    status: done
     priority: high
-    note: '作者 11-10 觉得离正式上线差一口气:要有动感和惊艳感,要有超越性的效果而不只是致敬;问是否以特殊 Shader 卡片切入。定为不做零散的 Shader 卡片,做一个带 zzzUI 语法的点阵引擎:格网按 --zero-slant 剪切,每格是一小块斜切块,由只依赖时刻的场点亮,Canvas 2D,全页一个循环,不发光,颜色取文字色。原型在 /studio/lattice:十种运动、Loader、跟随指针起涟漪的背景、稀有度配色的卡片表面。技术思路来自 lookbook 三个复刻 section(测试重跑、点阵加载器、标本),设计不搬。作者看过原型后再决定进 registry、文档、首页首屏,以及一个时间轴驱动的招牌代码块。'
+    completedAt: 2026-11-10
+    note: '作者 11-10 觉得离正式上线差一口气:要有动感和惊艳感,要有超越性的效果而不只是致敬;问是否以特殊 Shader 卡片切入。定为不做零散的 Shader 卡片,做一个带 zzzUI 语法的点阵引擎:格网按 --zero-slant 剪切,每格是一小块斜切块,由只依赖时刻的场点亮,Canvas 2D,全页一个循环,不发光,颜色取文字色。原型在 /studio/lattice:十种运动、Loader、跟随指针起涟漪的背景、稀有度配色的卡片表面。技术思路来自 lookbook 三个复刻 section(测试重跑、点阵加载器、标本),设计不搬。作者看过原型后说「可以，继续做」:引擎移入 lib/zero(lattice.ts、lattice-motions.ts),Lattice 与 Loader 进 components/zero 与 registry,各有文档页(中英)、示例、无障碍说明;Lattice 加受控的 time 属性,可由外部驱动时钟;首页首屏的背景换成跟随指针的点阵。'
+  - id: block-loading-screen
+    title: 代码块 Loading screen(时间轴驱动的加载界面)
+    area: 组件
+    status: done
+    priority: high
+    completedAt: 2026-11-10
+    note: '点阵之后的招牌代码块:四个阶段(Finding the relay、Syncing your loadout、Waking the district、Opening the gate),背景点阵每阶段一种动效,进度条按写好的曲线时停时跳,每阶段一条提示,结束后换成开始按钮。界面上的一切由时刻一个数算出,底部时间轴可暂停、拖动、重播,R 重新开始;减少动态效果时直接显示最后一帧并暂停。首页舞台的第一格换成它。'

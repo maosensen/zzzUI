@@ -55,7 +55,7 @@ commands. Works in Next, Vite, TanStack Start, React Router and Astro.
 
 ## Evidence on Hand
 
-Real: about 85 components, 11 blocks, 12 accents, solid icon set drawn in code, MIT licence, the
+Real: about 85 components, 12 blocks, 12 accents, solid icon set drawn in code, MIT licence, the
 GitHub repository, versioned changelog. No users, testimonials, download counts or adopters exist;
 none may be invented.
 

@@ -6,6 +6,25 @@ All notable changes to zzzUI are documented here. The format is based on
 
 ## [Unreleased]
 
+### Added
+
+- **Lattice**, a canvas of small cells cut on the slant and lit by a motion:
+  a backdrop that follows the pointer and rings where it has been, a card's
+  surface in a rarity's colour, or a motion of your own. Canvas 2D, no
+  dependencies, one animation loop for the page, one still frame under
+  reduced motion. `time` drives its clock from outside, to scrub it.
+- **Loader**, a small lattice that says something is loading: ten motions
+  drawn from zzzUI's own parts (the sheen, a hold button's fill, a gauge
+  charging), three sizes, the colour of the text.
+- **Loading screen**, a block that plays like a scene: four stages, each with
+  its own motion on the lattice behind, a progress bar that stalls and jumps,
+  and a timeline to pause and scrub.
+
+### Changed
+
+- The home page opens on the Loading screen, and a lattice follows the
+  pointer behind the first screen.
+
 ## [0.2.7] - 2026-11-05
 
 Made for coding agents, and quick to start: one prompt sets zzzUI up, every

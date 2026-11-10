@@ -81,6 +81,7 @@ src/
 │   └── theme-provider.tsx
 ├── lib/
 │   ├── zero/             # cn.ts (aware of the zero type scale), motion.ts (pairs motion.css)
+│   │                     # lattice.ts and lattice-motions.ts (the Lattice's engine and its motions)
 │   ├── logger.ts
 │   ├── get-query-client.ts
 │   ├── stores/           # zustand stores, one file per store
@@ -99,7 +100,8 @@ component in every state); it 404s in production builds.
 ### Site
 
 `/` is the showcase (src/app/[lang]/page.tsx, pieces in `_showcase/`), laid out as a game's loadout
-screen: the first screen picks a block and shows it working (`stage.tsx`), one dial re-cuts the
+screen: the first screen picks a block and shows it working (`stage.tsx`, over a Lattice that
+follows the pointer), one dial re-cuts the
 whole page (`slant-band.tsx`, on `[data-slant-root]`), a masonry wall of working app cards
 (`app-wall.tsx`, English like every demo; some drop out on a phone), the install on a band of the
 accent, and the codex (`codex.tsx`, read from the docs nav, which also gives the counts the

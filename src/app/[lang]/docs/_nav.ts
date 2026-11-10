@@ -28,6 +28,7 @@ export const docsNav: NavGroup[] = [
       { href: "/docs/blocks/leaderboard", title: "Leaderboard" },
       { href: "/docs/blocks/hud", title: "HUD" },
       { href: "/docs/blocks/title-screen", title: "Title screen" },
+      { href: "/docs/blocks/loading-screen", title: "Loading screen" },
       { href: "/docs/blocks/pause-menu", title: "Pause menu" },
       { href: "/docs/blocks/character-select", title: "Character select" },
       { href: "/docs/blocks/community-feed", title: "Community feed" },

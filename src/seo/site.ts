@@ -259,6 +259,20 @@ export const PAGES = [
     },
   },
   {
+    path: "/docs/blocks/loading-screen",
+    title: "Loading screen",
+    description:
+      "A game loading screen block for React: four stages on an animated lattice, a progress bar that stalls and jumps, tips, and a timeline to pause and scrub.",
+    crumb: "Loading screen",
+    group: "blocks",
+    zh: {
+      title: "Loading screen",
+      description:
+        "React 游戏加载界面代码块：四个阶段各有一种点阵动效，进度条时停时跳，每阶段一条提示，并带可暂停、可拖动的时间轴。",
+      crumb: "Loading screen",
+    },
+  },
+  {
     path: "/docs/blocks/pause-menu",
     title: "Pause menu",
     description:

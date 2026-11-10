@@ -733,6 +733,12 @@ in the style picked from four tried in the studio (the sheen).
   sections that replicate other people's work; none of their designs is used. Next, if the feel
   is right: move it to `lib/zero` and `components/zero`, a registry item, docs, the home page's
   first screen, and one timeline-driven block.
+- **The lattice ships** (2026-11-10, the author's go-ahead the same day): the engine and the
+  motions in `lib/zero`, Lattice and Loader as components with registry items and docs, a `time`
+  prop that hands the clock to the caller, and the Loading screen block, whose whole screen is
+  worked out from one number so its timeline pauses and scrubs. The home page's first slot is that
+  block and the first screen's backdrop is a lattice that follows the pointer. A new family of
+  effects, if it grows, builds on this engine rather than beside it.
 
 ## The look is ours
 

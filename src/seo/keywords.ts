@@ -451,6 +451,10 @@ export const KEYWORDS: Record<PagePath, { phrases: string[]; where: string }> =
       phrases: ["game title screen ui", "main menu react"],
       where: "description and lead",
     },
+    "/docs/blocks/loading-screen": {
+      phrases: ["game loading screen ui", "loading screen react"],
+      where: "description and lead",
+    },
     "/docs/blocks/pause-menu": {
       phrases: ["game pause menu ui", "pause screen react"],
       where: "description and lead",
