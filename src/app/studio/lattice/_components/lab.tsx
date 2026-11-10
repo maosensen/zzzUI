@@ -5,11 +5,12 @@ import { AccentSwitch } from "@/components/zero/accent-switch";
 import { Badge } from "@/components/zero/badge";
 import { Button } from "@/components/zero/button";
 import { ArrowRightIcon } from "@/components/zero/icons";
+import { Lattice } from "@/components/zero/lattice";
+import { Loader } from "@/components/zero/loader";
 import { Slider } from "@/components/zero/slider";
 import { Switch } from "@/components/zero/switch";
-import { stats } from "../_engine/lattice";
-import type { MaskName, MotionName } from "../_engine/motions";
-import { Lattice, Loader } from "./lattice";
+import { stats } from "@/lib/zero/lattice";
+import type { MaskName, MotionName } from "@/lib/zero/lattice-motions";
 
 /*
  * The lab for the lattice. One dial sets the slant for everything on the page, so you can watch

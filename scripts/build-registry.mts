@@ -624,6 +624,13 @@ const registry = {
       [dep("icon-spinner")],
     ),
     component(
+      "loader",
+      "Loader",
+      "A loader made of slant-cut cells: ten motions, three sizes, the colour of the text, and one still frame under reduced motion.",
+      [],
+      [dep("lattice")],
+    ),
+    component(
       "calendar",
       "Calendar",
       "A month of slanted day cells for one day or a range (react-day-picker).",
@@ -744,6 +751,31 @@ const registry = {
       "A reading on a slanted well that leaves a trail when it drops: health, shields, fuel.",
       ["@base-ui/react"],
     ),
+    {
+      ...component(
+        "lattice",
+        "Lattice",
+        "A canvas of cells cut on the slant and lit by a motion: a backdrop that follows the pointer, a card's surface, a loader. Canvas 2D, no dependencies.",
+        [],
+      ),
+      files: [
+        {
+          path: "src/components/zero/lattice.tsx",
+          type: "registry:ui",
+          target: "@components/zero/lattice.tsx",
+        },
+        {
+          path: "src/lib/zero/lattice.ts",
+          type: "registry:lib",
+          target: "@lib/zero/lattice.ts",
+        },
+        {
+          path: "src/lib/zero/lattice-motions.ts",
+          type: "registry:lib",
+          target: "@lib/zero/lattice-motions.ts",
+        },
+      ],
+    },
     component(
       "inventory",
       "Inventory",

@@ -288,6 +288,17 @@ export const KEYWORDS: Record<PagePath, { phrases: string[]; where: string }> =
       phrases: ["react loading spinner", "spinner component"],
       where: "description and lead",
     },
+    "/docs/loader": {
+      phrases: ["dot matrix loader react", "animated loader component"],
+      where: "description and lead",
+    },
+    "/docs/lattice": {
+      phrases: [
+        "animated dot grid background react",
+        "interactive canvas background",
+      ],
+      where: "description and lead",
+    },
     "/docs/calendar": {
       phrases: ["react date picker calendar", "date range picker dark"],
       where: "description and lead",

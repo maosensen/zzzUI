@@ -65,6 +65,11 @@ zzzUI 站点中文版的用词。中文是重写，不是翻译（user 级 `i18n
 | tooltip（图表的） | 提示框 | tooltip | Tooltip 组件页沿用组件名 |
 | playground | 演练场 | playground | 组件页上调属性、看效果、出代码的一节；控件名保留属性名原样 |
 | other frameworks | 其他框架 | other frameworks | Next 以外的安装方式（Vite、TanStack Start、React Router、Astro） |
+| lattice | 点阵 | lattice | Lattice 组件画出的整片格子；组件名 Lattice 不译 |
+| cell (of a lattice) | 格子 | cell | 点阵里的一格；亮起的叫「亮格」，未点亮的整体叫「静止的格网」 |
+| motion (of a lattice) | 动效 | motion | 点亮格子的函数；名称（sweep、fill……）保留英文 |
+| ripple | 涟漪 | ripple | 指针经过或点击处向外扩散的一圈亮格 |
+| loader | 加载指示器 | loader | 组件名 Loader 不译；Spinner 是「旋转的加载图标」 |
 
 ## 写法约定
 

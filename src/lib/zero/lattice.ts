@@ -1,12 +1,11 @@
 /**
- * The lattice: a grid of small cells on a canvas, each lit by a field. A prototype in the studio;
- * when it settles it moves to lib/zero and components/zero.
+ * The lattice's engine: a grid of small cells on a canvas, each lit by a field.
  *
  * What makes it zzzUI's: the grid is sheared by `--zero-slant`, and so is every cell, so a block
  * of cells is a slab and a column of them leans like the lettering. Fields work in the lattice's
  * own coordinates (u across, v down, before the shear), so anything they draw comes out cut on the
- * slant without knowing the angle. Nothing glows: a lit cell grows and fills, like everything
- * else here is lifted by its shape and not by a shadow.
+ * slant without knowing the angle. Nothing glows: a lit cell grows and fills, the way everything
+ * here is lifted by its shape and not by a shadow.
  *
  * A field depends only on the time it is given, so any frame can be drawn again: pausing, a
  * stand-still frame for reduced motion and scrubbing all come free. One animation loop draws every

@@ -193,6 +193,7 @@ export const docsNav: NavGroup[] = [
       { href: "/docs/scroll-area", title: "Scroll area" },
       { href: "/docs/aspect-ratio", title: "Aspect ratio" },
       { href: "/docs/spinner", title: "Spinner" },
+      { href: "/docs/loader", title: "Loader" },
       { href: "/docs/resizable", title: "Resizable" },
       { href: "/docs/masonry", title: "Masonry" },
     ],
@@ -215,6 +216,7 @@ export const docsNav: NavGroup[] = [
     group: "Game",
     zh: "游戏",
     pages: [
+      { href: "/docs/lattice", title: "Lattice" },
       { href: "/docs/gauge", title: "Gauge" },
       { href: "/docs/inventory", title: "Inventory" },
       { href: "/docs/hold-button", title: "Hold button" },

@@ -1362,6 +1362,20 @@ export const PAGES = [
     },
   },
   {
+    path: "/docs/loader",
+    title: "Loader",
+    description:
+      "A dot-matrix loader for React: ten motions made of slant-cut cells, three sizes, any text colour, and a still frame under reduced motion. Canvas 2D.",
+    crumb: "Loader",
+    group: "layout",
+    zh: {
+      title: "Loader",
+      description:
+        "React 点阵加载指示器组件：十种由斜切格子组成的动效，三种尺寸，颜色跟随文字颜色类，开启减少动态效果时停在一帧。基于 Canvas 2D。",
+      crumb: "Loader",
+    },
+  },
+  {
     path: "/docs/calendar",
     title: "Calendar",
     description:
@@ -1626,6 +1640,20 @@ export const PAGES = [
       description:
         "zzzUI 的从右到左（RTL）支持：基于 Base UI 的 DirectionProvider，让方向键与弹出层跟随文字方向。",
       crumb: "Direction",
+    },
+  },
+  {
+    path: "/docs/lattice",
+    title: "Lattice",
+    description:
+      "An animated dot-grid background for React: cells cut on the slant and lit by a motion, following the pointer with ripples. Canvas 2D, no dependencies.",
+    crumb: "Lattice",
+    group: "game",
+    zh: {
+      title: "Lattice",
+      description:
+        "React 动态点阵背景组件：按斜切角度切出的格子由动效逐格点亮，跟随指针并产生涟漪。基于 Canvas 2D，不依赖第三方库。",
+      crumb: "Lattice",
     },
   },
   {

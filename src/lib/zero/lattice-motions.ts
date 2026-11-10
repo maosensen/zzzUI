@@ -3,7 +3,7 @@
  * ring and edge they draw comes out leaning on the slant. Rings are measured with the larger of
  * the two distances, not the round one, so a ring is a slab's outline, not a circle.
  */
-import { type Cell, hash, type Mask, type Motion } from "./lattice";
+import { type Cell, hash, type Mask, type Motion } from "@/lib/zero/lattice";
 
 const TAU = Math.PI * 2;
 const clamp = (x: number) => Math.min(1, Math.max(0, x));

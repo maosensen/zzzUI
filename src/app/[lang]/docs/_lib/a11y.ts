@@ -13,6 +13,44 @@ export type A11yNote = { en: string; zh: string };
 export type A11y = { keys: KeyRow[]; notes: A11yNote[] };
 
 export const A11Y: Record<string, A11y> = {
+  lattice: {
+    keys: [],
+    notes: [
+      {
+        en: "It is decoration: the canvas is hidden from screen readers and takes no focus. Say what it stands for in the text beside it.",
+        zh: "它是装饰：画布对读屏软件隐藏，也不接收焦点。它代表的含义应写在旁边的文字里。",
+      },
+      {
+        en: "Under reduced motion it draws one frame and holds it, and does not follow the pointer.",
+        zh: "系统开启「减少动态效果」时，它只绘制一帧并保持不动，也不跟随指针。",
+      },
+      {
+        en: "Following the pointer is an extra, never the only way to anything: nothing is revealed or triggered by it.",
+        zh: "跟随指针只是点缀，不是任何功能的唯一入口：它不会显示或触发任何内容。",
+      },
+      {
+        en: "Text over a backdrop must keep its contrast against the lit cells: fade the lattice under the text with a mask, as the first example does.",
+        zh: "置于背景之上的文字要对亮起的格子保持足够的对比度：像第一个示例那样，用遮罩让文字下方的点阵变暗。",
+      },
+    ],
+  },
+  loader: {
+    keys: [],
+    notes: [
+      {
+        en: 'It renders role="status" with the accessible name "Loading"; label names what is loading.',
+        zh: '它渲染为 role="status"，可访问名称为「Loading」；用 label 说明正在加载的内容。',
+      },
+      {
+        en: "With label={null} it is hidden from screen readers: use that when the text beside it already says what is happening, so it is not announced twice.",
+        zh: "传入 label={null} 时对读屏软件隐藏：旁边的文字已有说明时使用，避免重复播报。",
+      },
+      {
+        en: "Under reduced motion it holds one frame; the status and its label still say that something is loading.",
+        zh: "系统开启「减少动态效果」时停在一帧上；状态与名称仍会说明正在加载。",
+      },
+    ],
+  },
   "accent-picker": {
     keys: [
       {
