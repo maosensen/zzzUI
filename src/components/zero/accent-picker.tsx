@@ -67,7 +67,7 @@ function OwnColour({
   };
 
   return (
-    <div className="grid gap-2 border-zero-line border-t-(length:--zero-stroke-thin) pt-3">
+    <div className="grid grid-cols-1 gap-2 border-zero-line border-t-(length:--zero-stroke-thin) pt-3">
       <label
         htmlFor={`${id}-hex`}
         className="font-black font-zero text-zero-xs uppercase italic tracking-[0.14em]"
