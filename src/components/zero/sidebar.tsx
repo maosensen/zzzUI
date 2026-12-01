@@ -474,6 +474,7 @@ function SidebarMenuButton({
           "text-zero-md [--slab-h:var(--height-zero-md)] [&_svg]:size-[1.15em]",
           "data-active:[--slab-fill:var(--color-zero-accent)] data-active:[--slab-ink:var(--color-zero-ink)]",
           "group-data-[collapsible=icon]/sidebar:w-[calc(var(--height-zero-md)*(1+tan(var(--zero-slant))))]",
+          "group-data-[collapsible=icon]/sidebar:[&>span:last-child:not(:only-child)]:sr-only",
           className,
         ),
       },
