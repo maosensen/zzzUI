@@ -6,6 +6,11 @@ All notable changes to zzzUI are documented here. The format is based on
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-11
+
+Something that moves: a lattice of slant-cut cells, a loader and a loading
+screen built on it, and four accent presets in place of twelve.
+
 ### Added
 
 - **Lattice**, a canvas of small cells cut on the slant and lit by a motion:
@@ -22,7 +27,7 @@ All notable changes to zzzUI are documented here. The format is based on
 
 ### Changed
 
-- **Four accent presets, not twelve**: lime, amber, mono and yellow stay.
+- **Breaking: four accent presets, not twelve**: lime, amber, mono and yellow stay.
   Cyan, magenta, mint, sky, violet, leaf, iris and orchid are gone from the
   foundation, the Accent switch and the Accent picker. To keep one, set it as
   a custom accent (`data-zero-accent="custom"` with `--zero-accent` and
@@ -32,6 +37,15 @@ All notable changes to zzzUI are documented here. The format is based on
   removed preset falls back to the default.
 - The home page opens on the Loading screen, and a lattice follows the
   pointer behind the first screen.
+
+### Fixed
+
+- **Input** no longer pushes out what holds it: without a width, the browser
+  sized it to twenty characters, so in the Accent picker the custom colour
+  field and the last column of swatches ran past the popover's edge
+  ([#2](https://github.com/maosensen/zzzUI/issues/2)).
+- **Sidebar** folded to icons no longer shows a sliver of each row's label at
+  its right edge ([#3](https://github.com/maosensen/zzzUI/issues/3)).
 
 ## [0.2.7] - 2026-11-05
 
@@ -668,7 +682,8 @@ shadcn and Base UI, at https://zeroui.catforest.dev.
   can search, filter, take jobs from and hand them in, and a dial that turns
   the slant under a button, tabs and a field.
 
-[Unreleased]: https://github.com/maosensen/zzzUI/compare/v0.2.7...HEAD
+[Unreleased]: https://github.com/maosensen/zzzUI/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/maosensen/zzzUI/compare/v0.2.7...v0.3.0
 [0.2.7]: https://github.com/maosensen/zzzUI/compare/v0.2.6...v0.2.7
 [0.2.6]: https://github.com/maosensen/zzzUI/compare/v0.2.5...v0.2.6
 [0.2.5]: https://github.com/maosensen/zzzUI/compare/v0.2.4...v0.2.5

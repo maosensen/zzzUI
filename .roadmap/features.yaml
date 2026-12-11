@@ -933,6 +933,7 @@ features:
     status: done
     priority: high
     completedAt: 2026-11-10
+    shippedIn: v0.3.0
     note: '作者 11-10 觉得离正式上线差一口气:要有动感和惊艳感,要有超越性的效果而不只是致敬;问是否以特殊 Shader 卡片切入。定为不做零散的 Shader 卡片,做一个带 zzzUI 语法的点阵引擎:格网按 --zero-slant 剪切,每格是一小块斜切块,由只依赖时刻的场点亮,Canvas 2D,全页一个循环,不发光,颜色取文字色。原型在 /studio/lattice:十种运动、Loader、跟随指针起涟漪的背景、稀有度配色的卡片表面。技术思路来自 lookbook 三个复刻 section(测试重跑、点阵加载器、标本),设计不搬。作者看过原型后说「可以，继续做」:引擎移入 lib/zero(lattice.ts、lattice-motions.ts),Lattice 与 Loader 进 components/zero 与 registry,各有文档页(中英)、示例、无障碍说明;Lattice 加受控的 time 属性,可由外部驱动时钟;首页首屏的背景换成跟随指针的点阵。'
   - id: block-loading-screen
     title: 代码块 Loading screen(时间轴驱动的加载界面)
@@ -940,6 +941,7 @@ features:
     status: done
     priority: high
     completedAt: 2026-11-10
+    shippedIn: v0.3.0
     note: '点阵之后的招牌代码块:四个阶段(Finding the relay、Syncing your loadout、Waking the district、Opening the gate),背景点阵每阶段一种动效,进度条按写好的曲线时停时跳,每阶段一条提示,结束后换成开始按钮。界面上的一切由时刻一个数算出,底部时间轴可暂停、拖动、重播,R 重新开始;减少动态效果时直接显示最后一帧并暂停。首页舞台的第一格换成它。'
   - id: accents-four
     title: 强调色预设精简为四种(lime、amber、mono、yellow)
@@ -947,4 +949,5 @@ features:
     status: done
     priority: normal
     completedAt: 2026-11-10
+    shippedIn: v0.3.0
     note: '作者 11-10 圈出只保留这四个。去掉 cyan、magenta、mint、sky、violet、leaf、iris、orchid:tokens.css 的预设与选择器、AccentSwitch / AccentPicker 的 ACCENTS、文档(颜色、主题指南、Accent switch、Accent picker、Hooks、多语言)、README 三份、站点地图描述、registry 描述。其他颜色仍可作为自定义强调色(对墨黑文字 7 : 1);四个预设都在 12 : 1 以上。amber 与 yellow 接近传说档位,显示稀有度的界面用 lime 或 mono。已保存的被删预设回落到默认。首页首屏的数字由「12 种强调色」改为图表数量。'
