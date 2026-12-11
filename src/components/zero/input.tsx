@@ -75,7 +75,9 @@ function Input({ className, size, cut, start, end, ...props }: InputProps) {
       <InputPrimitive
         data-slot="input-control"
         className={cn(
-          "h-full min-w-0 flex-1 bg-transparent px-(--input-px) outline-none",
+          // w-full: without a width, the browser sizes an input to 20 characters, and that width
+          // pushes out whatever holds it (a popover, a narrow column)
+          "h-full w-full min-w-0 flex-1 bg-transparent px-(--input-px) outline-none",
           // inputs inherit neither colour nor size by default
           "font-semibold font-zero-text text-inherit [font-size:inherit] [line-height:inherit] caret-zero-accent",
           "placeholder:text-zero-text-3",
