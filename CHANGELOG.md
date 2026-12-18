@@ -6,6 +6,10 @@ All notable changes to zzzUI are documented here. The format is based on
 
 ## [Unreleased]
 
+### Added
+
+- A GitHub link in the site's header, on every page and screen size.
+
 ## [0.3.0] - 2026-12-11
 
 Something that moves: a lattice of slant-cut cells, a loader and a loading
