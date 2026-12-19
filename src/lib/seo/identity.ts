@@ -3,15 +3,15 @@
  * (yPulse docs/seo-geo.md §4)。
  *
  * **生成文件,不要手改。**源头是 yPulse `config/identity.yaml`,由 `pnpm matrix:seo --write` 写进每个
- * 公开站和 yPulse 自己。对外只用品牌 catforest,不建 Person(作者 2026-10-14 定)。
+ * 公开站和 yPulse 自己。对外只用品牌(catforest studio / 猫森工作室,2026-12-19 起),不建 Person(作者 2026-10-14 定)。
  */
 
 export const ORG_ID = "https://catforest.dev/#org";
 
 export const IDENTITY = {
   id: ORG_ID,
-  name: "catforest",
-  alternateName: ["猫森", "cat-forest", "CatForest"],
+  name: "catforest studio",
+  alternateName: ["猫森工作室", "catforest", "猫森", "cat-forest", "CatForest"],
   url: "https://catforest.dev",
   /** 方形 logo;空着就不输出。 */
   logo: "https://catforest.dev/brand/catforest.png",
