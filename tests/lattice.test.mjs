@@ -177,16 +177,23 @@ describe("motion behaviour", () => {
   test("charge leaves gap columns only from 12 columns up", () => {
     for (const cols of [5, 10, 11])
       assert.ok(lit(cols, 5).every(Boolean), `${cols} columns`);
-    assert.ok(!lit(12, 5).every(Boolean));
-    // the last column is not between segments, so it is not asserted
-    const dark = lit(15, 5)
-      .slice(0, 14)
-      .flatMap((on, col) => (on ? [] : [col]));
-    assert.deepEqual(dark, [2, 5, 8, 11]);
+    const dark = (cols) => lit(cols, 5).flatMap((on, col) => (on ? [] : [col]));
+    assert.deepEqual(dark(14), [2, 5, 8, 11]);
+    for (let cols = 12; cols <= 60; cols++) {
+      const gaps = dark(cols);
+      assert.equal(gaps.length, 4, `${cols} columns: ${gaps}`);
+      const ends = [-1, ...gaps, cols];
+      const widths = ends.slice(1).map((end, i) => end - ends[i] - 1);
+      assert.ok(
+        Math.min(...widths) >= 1 &&
+          Math.max(...widths) - Math.min(...widths) <= 1,
+        `${cols} columns: segments ${widths}`,
+      );
+    }
   });
 
-  test("levels keeps each column solid from the bottom, bright on top", () => {
-    for (const rows of [4, 6, 11]) {
+  test("levels keeps each column solid from the bottom, with one bright cap", () => {
+    for (const rows of [3, 4, 6, 11, 16]) {
       const heights = new Set();
       for (let t = 0; t < 8; t += 0.13) {
         const values = frame("levels", grid(7, rows), t);
@@ -196,15 +203,13 @@ describe("motion behaviour", () => {
             up.push(values[row * 7 + col]);
           const height = up.filter((v) => v > 0).length;
           assert.ok(height >= 1, "the bottom cell is always lit");
-          assert.ok(up.slice(0, height).every((v) => v === 0.42 || v === 1));
-          // nothing dim sits above a bright cell
-          const bright = up.indexOf(1);
-          if (bright >= 0)
-            assert.ok(up.slice(bright, height).every((v) => v === 1));
+          assert.ok(up.slice(0, height - 1).every((v) => v === 0.42));
+          assert.equal(up[height - 1], 1, "one bright cap, on top");
           heights.add(height);
         }
       }
-      assert.ok(heights.size > 2, "levels must rise and fall");
+      // three rows only ever show two heights: the top one needs a full level
+      assert.ok(heights.size >= Math.min(3, rows - 1), "levels rise and fall");
     }
   });
 

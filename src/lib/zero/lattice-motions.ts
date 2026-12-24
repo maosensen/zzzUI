@@ -89,9 +89,11 @@ export const motions = {
       0.5 +
       0.32 * Math.sin(t * (1.6 + a * 1.9) + a * 9) +
       0.18 * Math.sin(t * 3.7 + col * 0.8);
-    const y = rows > 1 ? 1 - row / (rows - 1) : 0;
-    if (y > level) return 0;
-    return level - y < 1.2 / rows ? 1 : 0.42;
+    // counted in whole cells, so the topmost lit one is always the cap, and the only one
+    const up = rows - 1 - row;
+    const top = Math.floor(level * (rows - 1));
+    if (up > top) return 0;
+    return up === top ? 1 : 0.42;
   },
 
   /** Noise that gathers in a drifting band, with the odd row torn across: a signal breaking up. */
@@ -123,10 +125,13 @@ export const motions = {
 
   /** Five segments light one by one, hold, and clear: a gauge charging. */
   charge: ({ col, cols }, { t }) => {
-    const x = (col + 0.5) / cols;
-    const segment = Math.floor(x * 5);
-    // a column of gap between segments, when there is room for one
-    if (cols >= 12 && Math.floor(((col + 1) / cols) * 5) !== segment) return 0;
+    // a column of gap after each segment, when there is room; the last one's falls off the end, so
+    // it is counted in the width and the segments come out even
+    const gaps = cols >= 12;
+    const width = gaps ? cols + 1 : cols;
+    const segmentOf = (c: number) => Math.floor(((c + 0.5) / width) * 5);
+    const segment = segmentOf(col);
+    if (gaps && segmentOf(col + 1) !== segment) return 0;
     const p = ((t / 2.8) % 1) * 7;
     const lit = Math.floor(p);
     if (lit >= 6 || segment > lit) return 0;

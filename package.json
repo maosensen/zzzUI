@@ -10,6 +10,7 @@
     "start": "next start --port 4374",
     "lint": "biome check",
     "format": "biome format --write",
+    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test tests/lattice.test.mjs",
     "registry:build": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/build-registry.mts && shadcn build",
     "llms:build": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/build-llms.mts",
     "cf:build": "opennextjs-cloudflare build",

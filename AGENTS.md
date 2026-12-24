@@ -211,6 +211,7 @@ Root layout wraps children in `<Providers>` from `@/components/providers`. The o
 pnpm dev              # Turbopack dev server
 pnpm build            # Production build
 pnpm start            # Run production build
+pnpm test             # Unit tests (the lattice engine), Node 24
 pnpm biome check      # Lint + format check
 pnpm biome check --write  # Apply fixes
 ```

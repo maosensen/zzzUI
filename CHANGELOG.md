@@ -10,6 +10,13 @@ All notable changes to zzzUI are documented here. The format is based on
 
 - A GitHub link in the site's header, on every page and screen size.
 
+### Fixed
+
+- Lattice and Loader, `charge`: the last column lights up, and the five segments are even, with a
+  gap between each two, at any width from 12 columns up.
+- Lattice and Loader, `levels`: every column has exactly one bright cap, whatever the number of
+  rows.
+
 ## [0.3.0] - 2026-12-11
 
 Something that moves: a lattice of slant-cut cells, a loader and a loading
