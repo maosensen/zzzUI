@@ -10,6 +10,11 @@ All notable changes to zzzUI are documented here. The format is based on
 
 - A GitHub link in the site's header, on every page and screen size.
 
+### Changed
+
+- The site has a mark of its own, a Z with a dot in the accent colour: before the name in the header
+  (from 390 px up) and in the browser tab.
+
 ### Fixed
 
 - Lattice and Loader, `charge`: the last column lights up, and the five segments are even, with a

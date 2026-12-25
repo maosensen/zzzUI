@@ -5,6 +5,7 @@ import { REPO_URL } from "@/lib/site";
 import { version } from "../../../../package.json";
 import { DocsSearch } from "./docs-search";
 import { LangSwitch } from "./lang-switch";
+import { Mark } from "./mark";
 import { searchGroups } from "./search-index";
 import { SiteAccentPicker } from "./site-accent-picker";
 
@@ -17,9 +18,13 @@ export function SiteHeader({ end }: { end?: ReactNode }) {
     <header className="sticky top-0 z-zero-sticky flex h-16 items-center gap-4 bg-zero-void px-4 sm:gap-8 sm:px-8">
       <Link
         href={link("/")}
-        className="rotate-(--zero-tilt) font-black font-zero text-zero-xl italic outline-none focus-visible:text-zero-focus"
+        className="flex rotate-(--zero-tilt) items-center gap-2 font-black font-zero text-zero-xl italic outline-none focus-visible:text-zero-focus"
       >
-        zzz<span className="text-zero-accent">UI</span>
+        {/* the bar has no room for it on the narrowest phones */}
+        <Mark className="size-7 shrink-0 [--mark-dot:var(--color-zero-accent)] max-[390px]:hidden" />
+        <span>
+          zzz<span className="text-zero-accent">UI</span>
+        </span>
       </Link>
       <Link
         href={link("/docs/changelog")}
