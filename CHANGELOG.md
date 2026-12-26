@@ -6,6 +6,11 @@ All notable changes to zzzUI are documented here. The format is based on
 
 ## [Unreleased]
 
+### Changed
+
+- The site runs on Next.js 16.5.3, with its December 2026 security fixes, and on
+  OpenNext 1.21.2. The components are unchanged.
+
 ## [0.3.1] - 2026-12-25
 
 ### Added

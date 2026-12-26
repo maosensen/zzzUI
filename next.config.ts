@@ -4,6 +4,9 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   reactCompiler: true,
+  // Next.js would remind coding agents to upgrade it, and write that into AGENTS.md. It has to move
+  // together with OpenNext, so the reminders are off.
+  experimental: { agentUpgrade: false },
   // The old name's domain: every page moves for good to the same path on the new one. Static
   // files (the registry's JSON) are served before this runs, on either domain.
   async redirects() {
