@@ -6,6 +6,8 @@ All notable changes to zzzUI are documented here. The format is based on
 
 ## [Unreleased]
 
+## [0.3.2] - 2026-12-27
+
 ### Changed
 
 - The site runs on Next.js 16.5.3, with its December 2026 security fixes, and on
@@ -705,7 +707,8 @@ shadcn and Base UI, at https://zeroui.catforest.dev.
   can search, filter, take jobs from and hand them in, and a dial that turns
   the slant under a button, tabs and a field.
 
-[Unreleased]: https://github.com/maosensen/zzzUI/compare/v0.3.1...HEAD
+[Unreleased]: https://github.com/maosensen/zzzUI/compare/v0.3.2...HEAD
+[0.3.2]: https://github.com/maosensen/zzzUI/compare/v0.3.1...v0.3.2
 [0.3.1]: https://github.com/maosensen/zzzUI/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/maosensen/zzzUI/compare/v0.2.7...v0.3.0
 [0.2.7]: https://github.com/maosensen/zzzUI/compare/v0.2.6...v0.2.7
